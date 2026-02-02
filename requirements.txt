@@ -1,0 +1,10 @@
+numpy>=1.24
+pandas>=2.0
+opencv-python>=4.7
+mediapipe>=0.10
+tqdm>=4.65
+scikit-learn>=1.2
+matplotlib>=3.7
+tensorflow>=2.12
+h5py>=3.8
+python-dotenv>=1.0

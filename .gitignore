@@ -1,0 +1,62 @@
+# ===============================
+# Python cache & compiled files
+# ===============================
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# ===============================
+# Virtual Environment
+# ===============================
+venv/
+.env/
+.venv/
+
+# ===============================
+# Dataset (DO NOT UPLOAD)
+# ===============================
+data/
+videos/
+*.mp4
+*.avi
+*.mov
+
+# ===============================
+# Processed files (generated)
+# ===============================
+processed/*.npy
+processed/labels.csv
+processed/class_map.json
+
+# ===============================
+# Trained Models (large files)
+# ===============================
+models/
+*.h5
+*.keras
+*.tflite
+
+# ===============================
+# Logs & checkpoints
+# ===============================
+logs/
+checkpoints/
+*.log
+
+# ===============================
+# Jupyter Notebook
+# ===============================
+.ipynb_checkpoints/
+
+# ===============================
+# OS specific files
+# ===============================
+.DS_Store
+Thumbs.db
+
+# ===============================
+# IDE / Editor settings
+# ===============================
+.vscode/
+.idea/
